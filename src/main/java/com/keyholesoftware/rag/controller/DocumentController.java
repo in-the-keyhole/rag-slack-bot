@@ -89,7 +89,7 @@ public class DocumentController {
             @RequestParam String collection,
             @RequestParam String query,
             @RequestParam(defaultValue = "6") int topK,
-            @RequestParam(defaultValue = "0") int similarityThreshold) {
+            @RequestParam(defaultValue = "0") double similarityThreshold) {
 
         List<Document> results = pdfEmbeddingService.searchSimilar(collection, query, topK, similarityThreshold);
         return ResponseEntity.ok(results);

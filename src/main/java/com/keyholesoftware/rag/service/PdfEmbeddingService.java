@@ -53,7 +53,7 @@ public class PdfEmbeddingService {
     }
 
     // Method to search similar content
-    public List<Document> searchSimilar(String collection, String query, int topK, int similarityThreshold) {
+    public List<Document> searchSimilar(String collection, String query, int topK, double similarityThreshold) {
         SearchRequest searchRequest = SearchRequest.builder()
                 .query(query)
                 .topK(topK)
