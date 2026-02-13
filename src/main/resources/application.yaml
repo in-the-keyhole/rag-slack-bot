@@ -31,7 +31,7 @@ chroma-db:
   collections:
     minnkota:
       prompt-refinements: Terrova-QUEST
-      initialize-schema: true
+      # initialize-schema: false
     employeehandbook:
       prompt-refinements: keyhole
-      initialize-schema: true
+      # initialize-schema: false
